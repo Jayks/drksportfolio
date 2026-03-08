@@ -71,11 +71,11 @@ export default function AcademicProfileSection() {
                         transition={{ duration: 0.7 }}
                     >
                         <Image
-                            src="/images/hero-doctor.png"
+                            src="/images/KS2.jpeg"
                             alt="Academic Profile"
                             width={600}
                             height={400}
-                            style={{ width: '100%', height: '400px', objectFit: 'cover' }}
+                            style={{ width: '100%', height: '400px', objectFit: 'cover', objectPosition: 'top' }}
                         />
                         <div className="overlay" />
                     </motion.div>

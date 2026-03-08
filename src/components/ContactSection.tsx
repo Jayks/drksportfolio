@@ -67,7 +67,7 @@ export default function ContactSection() {
                             </div>
                             <div>
                                 <h4>Email</h4>
-                                <p>dr.karthicksekar@clinic.com</p>
+                                <p>dr.karthicksekar@thomsonhospitals.com</p>
                             </div>
                         </div>
 
@@ -77,7 +77,7 @@ export default function ContactSection() {
                             </div>
                             <div>
                                 <h4>Phone</h4>
-                                <p>+60 12-345 6789</p>
+                                <p>03-6287 1111</p>
                             </div>
                         </div>
 
@@ -87,7 +87,7 @@ export default function ContactSection() {
                             </div>
                             <div>
                                 <h4>Clinic Location</h4>
-                                <p>Kuala Lumpur, Malaysia</p>
+                                <p>Thomson Hospital, 11, Jalan Teknologi, PJU 5, Kota Damansara, 47810 Petaling Jaya, Selangor, Malaysia</p>
                             </div>
                         </div>
 
@@ -103,11 +103,15 @@ export default function ContactSection() {
                         </div>
 
                         <div className="contact-map">
-                            <div className="map-placeholder">
-                                <FiMapPin size={32} />
-                                <span>Clinic Location Map</span>
-                                <span style={{ fontSize: '0.75rem' }}>Kuala Lumpur, Malaysia</span>
-                            </div>
+                            <iframe
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3983.8344583161397!2d101.57626637500001!3d3.148795096826647!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31cc4ec9945cd759%3A0xe7dc79f7158782a1!2sThomson%20Hospital%20Kota%20Damansara!5e0!3m2!1sen!2smy!4v1709900000000!5m2!1sen!2smy"
+                                width="100%"
+                                height="100%"
+                                style={{ border: 0, borderRadius: '12px' }}
+                                allowFullScreen
+                                loading="lazy"
+                                referrerPolicy="no-referrer-when-downgrade"
+                            />
                         </div>
                     </motion.div>
 

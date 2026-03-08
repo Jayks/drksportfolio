@@ -29,7 +29,7 @@ export default function Footer() {
                         </div>
                     </div>
                     <p>
-                        Oral &amp; Maxillofacial Surgeon specializing in TMJ disorders, facial trauma, and advanced surgical care. Fellowship trained in Ireland &amp; UK.
+                        Oral &amp; Maxillofacial Surgeon and TMJ Specialist. Expert in managing complex facial trauma, head and neck infections, jaw deformities, and TMJ disorders. Fellowship trained in Ireland &amp; UK.
                     </p>
                 </div>
 
@@ -59,18 +59,18 @@ export default function Footer() {
                     <h4>Contact</h4>
                     <ul>
                         <li>
-                            <a href="mailto:dr.karthicksekar@clinic.com" style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
+                            <a href="mailto:dr.karthicksekar@thomsonhospitals.com" style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
                                 <FiMail size={14} /> Email Us
                             </a>
                         </li>
                         <li>
-                            <a href="tel:+60123456789" style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-                                <FiPhone size={14} /> +60 12-345 6789
+                            <a href="tel:0362871111" style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
+                                <FiPhone size={14} /> 03-6287 1111
                             </a>
                         </li>
                         <li>
                             <a href="#contact" style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-                                <FiMapPin size={14} /> Kuala Lumpur, MY
+                                <FiMapPin size={14} /> Petaling Jaya, MY
                             </a>
                         </li>
                     </ul>

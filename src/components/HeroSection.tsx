@@ -67,14 +67,13 @@ export default function HeroSection() {
                     >
                         <div className="hero-badge">
                             <span className="dot" />
-                            TMJ Specialist — Malaysia
+                            Oral & Maxillofacial Surgeon and TMJ Specialist
                         </div>
 
                         <h1 className="hero-name">
                             Dr. Karthick{' '}
                             <span className="highlight">Sekar</span>
                         </h1>
-                        <p className="hero-title">Oral &amp; Maxillofacial Surgeon</p>
 
                         <div className="hero-credentials">
                             <span className="credential">
@@ -111,7 +110,7 @@ export default function HeroSection() {
                     >
                         <div className="hero-image-container">
                             <Image
-                                src="/images/hero-doctor.png"
+                                src="/images/KS1.jpeg"
                                 alt="Dr. Karthick Sekar"
                                 fill
                                 style={{ objectFit: 'cover' }}

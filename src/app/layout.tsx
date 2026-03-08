@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Dr. Karthick Sekar | Oral & Maxillofacial Surgeon | TMJ Specialist Malaysia",
+  title: "Dr. Karthick Sekar | Oral & Maxillofacial Surgeon and TMJ Specialist Malaysia",
   description:
-    "Dr. Karthick Sekar is a fellowship-trained Oral & Maxillofacial Surgeon and TMJ Specialist based in Malaysia. FFD RCSI (Ireland), FDS RCS (Glasgow). Expert in TMJ disorders, TMJ arthroscopy, facial trauma, and advanced oral surgery.",
+    "Dr. Karthick Sekar is a highly skilled Oral & Maxillofacial Surgeon and TMJ Specialist based in Malaysia. FFD RCSI (Ireland), FDS RCS (Glasgow). Expert in managing complex facial trauma, head and neck infections, jaw deformities, and TMJ disorders.",
   keywords: [
     "TMJ specialist Malaysia",
     "oral surgeon Malaysia",
